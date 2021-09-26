@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "版本特性-2021-09-26",
+  "description": "版本特性-2021-09-26",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://surfer-modelling.cleword.cn/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://surfer.cleword.cn/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "版本特性-2021-09-26",
-  "description": ""
+  "cover": "https://static.cleword.cn/uploads/3e625788/xOH4NtC-QYSuxz9Ukp4X6.webp.png"
 }
