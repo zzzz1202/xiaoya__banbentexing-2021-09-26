@@ -1,9 +1,8 @@
 $schema: Slideshow
 
 幻灯片:
-  # NOTE 内容是从这里抄的：https://ppt.baomitu.com/d/bfa3b7d8#/
 
-  标题: 莆田科技馆-南坛研学介绍
+  标题: 版本介绍
 
   背景颜色: 白
 
